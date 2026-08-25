@@ -1,0 +1,4 @@
+title:: A second-order theory of texture for depth from focus
+url:: https://imaging.cs.cmu.edu/second-order-texture/
+img:: https://imaging.cs.cmu.edu/second-order-texture/index_files/texture.png
+year:: 2026
